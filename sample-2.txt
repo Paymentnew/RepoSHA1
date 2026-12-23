@@ -1,0 +1,2 @@
+This is the second sample text file.
+Use it as a simple example or starter file.
