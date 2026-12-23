@@ -1,0 +1,7 @@
+This is a sample file.
+
+It contains a few lines of sample text
+so you can test reading, editing and displaying files.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
