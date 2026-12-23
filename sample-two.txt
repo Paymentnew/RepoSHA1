@@ -1,0 +1,3 @@
+Sample file two
+
+This is a second example text file with distinct content.
