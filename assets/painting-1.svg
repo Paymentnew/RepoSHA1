@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Dawn over the Hills — placeholder painting</title>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e9b88c"/><stop offset="1" stop-color="#f5dfbd"/></linearGradient></defs>
+  <rect width="800" height="600" fill="#dfcfad"/><rect x="28" y="28" width="744" height="544" fill="url(#sky)"/>
+  <circle cx="561" cy="235" r="80" fill="#f2a760"/><path d="M28 390 195 250l146 147 140-174 263 216v133H28Z" fill="#78877a"/>
+  <path d="m28 450 202-108 156 119 179-141 207 148v104H28Z" fill="#415d5c"/><path d="M28 492q168-35 337 7t407-9v82H28Z" fill="#344d4d"/>
+  <path d="M52 80h696M52 520h696" stroke="#fff0d8" stroke-opacity=".3" stroke-width="3"/>
+</svg>
