@@ -1,0 +1,3 @@
+Sample file 2
+
+This file contains a second example for demonstration purposes.
