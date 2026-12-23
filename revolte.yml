@@ -1,0 +1,11 @@
+revolte:
+  version: '1.0'
+  project: First project
+  appName: FIRST APP
+  env:
+    qa:
+      branch: main
+    staging:
+      branch: revolte-branch-3f4d7ee9
+    production:
+      branch: main
