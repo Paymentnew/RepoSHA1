@@ -1,0 +1,154 @@
+:root {
+  --bg: #f7f4ef;
+  --ink: #1f1d1a;
+  --muted: #6b655c;
+  --accent: #8a3b2e;
+  --card: #fff;
+  --radius: 6px;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; line-height: 1.6; }
+body.no-scroll { overflow: hidden; }
+img { display: block; max-width: 100%; }
+a { color: var(--accent); }
+
+h1, h2 { line-height: 1.2; margin: 0 0 0.5em; }
+h2 { font-size: 2rem; font-weight: normal; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: var(--bg);
+  border-bottom: 1px solid #e2ddd4;
+}
+.site-title {
+  color: var(--ink);
+  font-size: 1.4rem;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+}
+.site-nav { display: flex; gap: 1.5rem; }
+.site-nav a { color: var(--ink); text-decoration: none; }
+.site-nav a:hover, .site-nav a:focus-visible { color: var(--accent); text-decoration: underline; }
+
+.hero {
+  padding: 6rem 2rem 5rem;
+  text-align: center;
+  background: linear-gradient(180deg, #efe7dc, var(--bg));
+}
+.hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); }
+.hero p { color: var(--muted); font-size: 1.15rem; margin-bottom: 2rem; }
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  background: var(--accent);
+  color: #fff;
+  border-radius: var(--radius);
+  text-decoration: none;
+}
+.button:hover, .button:focus-visible { background: #6f2e23; }
+
+.gallery-section, .about-section, .contact-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
+.filter {
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.filter.is-active, .filter:hover, .filter:focus-visible { background: var(--ink); color: var(--bg); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.card {
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--card);
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover, .card:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.card-caption { display: flex; flex-direction: column; padding: 0.9rem 1rem 1rem; }
+.card-caption span { color: var(--muted); font-size: 0.9rem; }
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: rgba(20, 18, 16, 0.92);
+}
+.lightbox[hidden] { display: none; }
+.lightbox-figure { max-width: min(1000px, 100%); margin: 0; color: #f2efe9; text-align: center; }
+.lightbox-figure img { max-height: 78vh; margin: 0 auto; object-fit: contain; }
+.lightbox-figure figcaption { display: flex; flex-direction: column; margin-top: 1rem; }
+.lightbox-figure figcaption span + span { color: #bdb6ab; font-size: 0.95rem; }
+.lightbox button {
+  position: absolute;
+  padding: 0.5rem 1rem;
+  border: 0;
+  background: none;
+  color: #f2efe9;
+  font-size: 2.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.lightbox button:hover, .lightbox button:focus-visible { color: #fff; }
+.lightbox-close { top: 0.5rem; right: 1rem; }
+.lightbox-prev { top: 50%; left: 0.5rem; transform: translateY(-50%); }
+.lightbox-next { top: 50%; right: 0.5rem; transform: translateY(-50%); }
+
+.site-footer { padding: 2rem; border-top: 1px solid #e2ddd4; color: var(--muted); text-align: center; }
+
+@media (max-width: 600px) {
+  .site-header { padding: 1rem; }
+  .site-nav { gap: 1rem; }
+  .gallery-section, .about-section, .contact-section { padding: 3rem 1.25rem; }
+  .lightbox { padding: 1rem; }
+  .lightbox-prev { left: -0.5rem; }
+  .lightbox-next { right: -0.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .card { transition: none; }
+}

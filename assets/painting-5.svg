@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Night Garden — placeholder painting</title>
+  <rect width="800" height="600" fill="#d2bda0"/><rect x="28" y="28" width="744" height="544" fill="#242e3d"/>
+  <circle cx="590" cy="136" r="58" fill="#e7d6ad"/><circle cx="612" cy="120" r="55" fill="#242e3d"/>
+  <path d="M28 410q119-109 246-5t255-14q126-82 243 5v176H28Z" fill="#2d493e"/>
+  <path d="M120 560q39-131 79-247m65 247q-14-144 39-253m112 253q41-136 98-246m87 246q-7-103 62-177" fill="none" stroke="#718366" stroke-width="13"/>
+  <g fill="#af7ab0"><circle cx="190" cy="298" r="26"/><circle cx="165" cy="280" r="22"/><circle cx="215" cy="276" r="22"/><circle cx="300" cy="304" r="28"/><circle cx="276" cy="283" r="22"/><circle cx="324" cy="279" r="22"/><circle cx="510" cy="306" r="28"/><circle cx="484" cy="285" r="22"/><circle cx="536" cy="280" r="22"/><circle cx="672" cy="372" r="26"/><circle cx="648" cy="350" r="20"/><circle cx="696" cy="349" r="20"/></g>
+  <g fill="#e4bd83"><circle cx="190" cy="298" r="8"/><circle cx="300" cy="304" r="8"/><circle cx="510" cy="306" r="8"/><circle cx="672" cy="372" r="8"/></g>
+  <path d="M52 75h696M52 525h696" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+</svg>

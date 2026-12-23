@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Red Field — placeholder painting</title>
+  <rect width="800" height="600" fill="#d7c7a8"/><rect x="28" y="28" width="744" height="544" fill="#b7aa84"/>
+  <path d="M28 90q185-48 350 17t394 0v190q-201 38-391-12T28 316Z" fill="#d67b54"/>
+  <path d="M28 248q199-45 390 13t354-15v187q-160-3-355 38T28 436Z" fill="#9f4439"/>
+  <path d="M28 401q185-42 374 20t370-7v158H28Z" fill="#576b50"/>
+  <path d="M87 141q190 54 318 4m-274 99q177 59 340 13m-351 179q183-56 330 3m64-3q95-26 197-8" fill="none" stroke="#edc78c" stroke-width="13" stroke-linecap="round" opacity=".7"/>
+  <circle cx="588" cy="157" r="34" fill="#f0bd78"/><path d="M52 75h696M52 525h696" stroke="#fff0d8" stroke-opacity=".35" stroke-width="3"/>
+</svg>

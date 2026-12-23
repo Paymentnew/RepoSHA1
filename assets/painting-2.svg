@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Harbour Blue — placeholder painting</title>
+  <rect width="800" height="600" fill="#e1cdb0"/><rect x="30" y="30" width="740" height="540" fill="#c9d5ce"/>
+  <path d="M30 225q120-26 240 0t240 0 260 0v250H30Z" fill="#588a92"/><path d="M30 340q165-25 330 8t410-4v164H30Z" fill="#426d78"/>
+  <path d="M30 470h740v100H30Z" fill="#cfb58e"/><path d="M130 280v152m0-150h104l-4 145H117m210-174v181m0-176h112l-9 170H313" fill="none" stroke="#f0dfc4" stroke-width="8"/>
+  <path d="m230 296-86 73h81m199-98-91 89h82" fill="#d46b50"/><path d="M350 414h120m-300 18h132" stroke="#f1e4cc" stroke-width="5" opacity=".65"/>
+  <path d="M50 80h700M50 520h700" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+</svg>

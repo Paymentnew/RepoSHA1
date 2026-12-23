@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Coastal Study — placeholder painting</title>
+  <rect width="800" height="600" fill="#ddccb0"/><rect x="30" y="30" width="740" height="540" fill="#b7d0c5"/>
+  <path d="M30 190q168-23 340 2t400-4v230q-202-23-395 8t-345-7Z" fill="#6eaaa5"/>
+  <path d="M30 330q190 31 360-2t380 4v132q-179 54-363 30T30 467Z" fill="#4f8987"/>
+  <path d="M30 430q199-28 379 18t361 4v118H30Z" fill="#e3d1ad"/>
+  <path d="M60 148q155-18 270 0m-133 78q144-20 283 2m93 88q71-11 133 2" fill="none" stroke="#eaf0d8" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <path d="M83 492q173-28 305 5m87 11q102-18 237 2" fill="none" stroke="#c49c70" stroke-width="5" opacity=".65"/>
+  <circle cx="635" cy="125" r="38" fill="#e9c68b"/><path d="M52 75h696M52 525h696" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+</svg>

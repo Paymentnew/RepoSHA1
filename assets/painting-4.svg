@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Quiet Room — placeholder painting</title>
+  <rect width="800" height="600" fill="#d8c4a8"/><rect x="30" y="30" width="740" height="540" fill="#d5c8b0"/>
+  <path d="M30 30h740v80H30Z" fill="#9d8069"/><path d="M30 495h740v75H30Z" fill="#8e725f"/>
+  <rect x="122" y="132" width="294" height="300" fill="#6f817b"/><rect x="143" y="153" width="252" height="257" fill="#b6d0c6"/>
+  <path d="M143 306q92-74 252-17v121H143Z" fill="#768f7b"/><circle cx="328" cy="221" r="46" fill="#e8bd79"/>
+  <path d="M269 153v257m-126-128h252" stroke="#eee0c9" stroke-width="12"/>
+  <path d="M506 492V291q91-61 177 0v201Z" fill="#b37c58"/><path d="M528 490V310q67-42 133 0v180Z" fill="#d69c65"/>
+  <path d="M504 493h184" stroke="#624b3f" stroke-width="13"/><path d="M54 75h692M54 525h692" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+</svg>
